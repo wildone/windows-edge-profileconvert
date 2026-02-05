@@ -36,19 +36,19 @@
 
 .EXAMPLE
   # Inspect + show planned actions (no writes)
-  .\EdgeProfile-Inspect.v3.ps1 "Personal" "Work"
+  .\EdgeProfile-Inspect.ps1 "Personal" "Work"
 
 .EXAMPLE
   # Convert (backup and apply)
-  .\EdgeProfile-Inspect.v3.ps1 "Personal" "Profile 8" -Convert
+  .\EdgeProfile-Inspect.ps1 "Personal" "Profile 8" -Convert
 
 .EXAMPLE
   # Rollback to latest backup
-  .\EdgeProfile-Inspect.v3.ps1 "Personal" -Rollback
+  .\EdgeProfile-Inspect.ps1 "Personal" -Rollback
 
 .EXAMPLE
   # Rollback from a specific backup file
-  .\EdgeProfile-Inspect.v3.ps1 "Personal" -Rollback -RollbackBackupPath ".\backup\Personal\Preferences.20260205-162705.bak"
+  .\EdgeProfile-Inspect.ps1 "Personal" -Rollback -RollbackBackupPath ".\backup\Personal\Preferences.20260205-162705.bak"
 #>
 
 [CmdletBinding(SupportsShouldProcess=$true)]
